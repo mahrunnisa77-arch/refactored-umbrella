@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detektif Jejak &amp; Makanan — Misi IPAS Hewan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-container">
+    <header class="top-bar" aria-label="Kontrol Aksesibilitas dan Guru">
+      <h1 class="app-title">Detektif Jejak &amp; Makanan</h1>
+      <div class="control-group">
+        <button id="btn-slow-mode" type="button" class="ctrl-btn" aria-pressed="false">
+          Kecepatan: Normal
+        </button>
+        <button id="btn-switch-mode" type="button" class="ctrl-btn" aria-pressed="false">
+          Satu Tombol (Scan): Mati
+        </button>
+        <button id="btn-replay-audio" type="button" class="ctrl-btn">
+          Putar Suara
+        </button>
+        <button id="btn-open-summary" type="button" class="ctrl-btn">
+          Rekap Guru
+        </button>
+      </div>
+    </header>
+
+    <section class="canvas-wrapper" aria-label="Area Permainan">
+      <canvas id="gameCanvas" width="1024" height="640"></canvas>
+    </section>
+
+    <section id="teacher-summary-panel" class="summary-panel" hidden aria-label="Panel Rekap Bukti Belajar Guru">
+      <div class="summary-header">
+        <h2>Rekap Bukti Belajar &amp; Rubrik Alasan Guru (Lokal)</h2>
+        <div class="control-group">
+          <button id="btn-export-json" type="button" class="ctrl-btn">Unduh JSON Lokal</button>
+          <button id="btn-close-summary" type="button" class="ctrl-btn">Tutup Panel</button>
+        </div>
+      </div>
+
+      <p class="privacy-note">
+        Data tersimpan lokal di perangkat ini dan tidak dikirim ke layanan AI eksternal.
+      </p>
+
+      <div id="summary-metrics" class="metrics-grid"></div>
+
+      <div class="rubric-legend">
+        <strong>Rubrik Alasan Guru (0–2):</strong>
+        <span><strong>0</strong> = Tidak ada alasan / tidak sesuai makanan</span> •
+        <span><strong>1</strong> = Menyebut makanan benar, belum menghubungkan ke kelompok</span> •
+        <span><strong>2</strong> = Menyebut makanan &amp; menghubungkan ke kelompok dengan benar</span>
+      </div>
+
+      <div id="summary-table-container" class="table-wrap"></div>
+    </section>
+
+    <footer class="help-bar" id="help-bar-text">
+      Sentuh/klik tombol besar, <strong>Panah + SPASI/ENTER</strong>, atau aktifkan <strong>Satu Tombol (Scan)</strong> (SPASI/ENTER pindah &amp; pilih).
+    </footer>
+  </main>
+
+  <script src="engineGame.js"></script>
+  <script src="data/misi-hewan.js"></script>
+  <script src="assessment/logger-asesmen.js"></script>
+  <script src="game-1.js"></script>
+</body>
+</html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detektif Jejak &amp; Makanan — Misi IPAS Hewan</title>
+
+  <!-- Ikon kecil di tab browser -->
+  <link rel="icon" type="image/png" href="detektif_mencar_jejak.png" />
+
+  <!-- Thumbnail saat tautan dibagikan (Open Graph) -->
+  <meta property="og:title" content="Detektif Jejak &amp; Makanan" />
+  <meta property="og:description" content="Dora & Keranjang Makanan • Misi IPAS Hewan" />
+  <meta property="og:image" content="detektif_mencar_jejak.png" />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
