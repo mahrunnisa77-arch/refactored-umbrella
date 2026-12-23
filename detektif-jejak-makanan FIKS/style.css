@@ -1,0 +1,206 @@
+:root {
+  --bg-main: #0f172a;
+  --bg-panel: #1e293b;
+  --text-light: #f8fafc;
+  --accent-primary: #facc15;
+  --accent-success: #22c55e;
+  --accent-warning: #f97316;
+  --border-high: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background-color: var(--bg-main);
+  color: var(--text-light);
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1060px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top-bar {
+  background-color: var(--bg-panel);
+  border: 3px solid var(--border-high);
+  border-radius: 14px;
+  padding: 12px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.65rem;
+  letter-spacing: 0.5px;
+  color: var(--accent-primary);
+}
+
+.control-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ctrl-btn {
+  min-height: 52px;
+  padding: 10px 18px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 10px;
+  border: 2px solid var(--border-high);
+  background-color: #334155;
+  color: var(--text-light);
+  cursor: pointer;
+}
+
+.ctrl-btn[aria-pressed="true"] {
+  background-color: var(--accent-warning);
+  color: #0f172a;
+}
+
+.ctrl-btn:hover,
+.ctrl-btn:focus-visible {
+  outline: 4px solid var(--accent-primary);
+}
+
+.canvas-wrapper {
+  width: 100%;
+  background-color: var(--bg-panel);
+  border: 4px solid var(--border-high);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: manipulation;
+}
+
+.summary-panel {
+  background-color: var(--bg-panel);
+  border: 3px solid var(--accent-primary);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.summary-panel[hidden] {
+  display: none;
+}
+
+.summary-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.summary-header h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: var(--accent-primary);
+}
+
+.privacy-note {
+  margin: 0;
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.metric-card {
+  background-color: #0f172a;
+  border: 2px solid #64748b;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.metric-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.05rem;
+  color: #38bdf8;
+}
+
+.metric-card p {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.rubric-legend {
+  background-color: #0f172a;
+  border: 2px solid #475569;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.evidence-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+}
+
+.evidence-table th,
+.evidence-table td {
+  border: 2px solid #475569;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.evidence-table th {
+  background-color: #0f172a;
+  color: var(--accent-primary);
+}
+
+.rubric-select,
+.teacher-note-input {
+  width: 100%;
+  min-height: 40px;
+  font-size: 0.98rem;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 2px solid #ffffff;
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+.help-bar {
+  background-color: var(--bg-panel);
+  border: 2px solid var(--border-high);
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-size: 1.15rem;
+  text-align: center;
+}
